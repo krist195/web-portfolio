@@ -21,6 +21,58 @@ h1 {
     font-size: 1.75rem;
 }
 
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.ievades-rinda, .darbibas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.darbibas {
+    margin-top: 12px;
+}
+
+input {
+    flex: 1 1 200px;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #666;
+    border-radius: 4px;
+    font: inherit;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    font: inherit;
+    color: white;
+    background-color: #315fa5;
+    cursor: pointer;
+}
+
+input, button {
+    min-height: 44px;
+}
+
+button:hover {
+    background-color: #244a80;
+}
+
+input:focus, button:focus-visible {
+    outline: 3px solid #244a80;
+    outline-offset: 3px;
+}
+
+#zina {
+    min-height: 1.5em;
+    color: #9c2727;
+}
+
 #saraksts {
     padding: 0;
     list-style: none;
@@ -33,4 +85,8 @@ h1 {
     border-radius: 4px;
     background-color: white;
     overflow-wrap: anywhere;
+}
+
+#saraksts button {
+    margin-left: 12px;
 }
