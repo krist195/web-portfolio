@@ -4,13 +4,13 @@ Kristians Mierins, группа px24
 
 Vietne: https://krist195.github.io/web-portfolio/
 
-- vizitkarte/manavizitkarte.html: визитка N1
-- profils/: страница N2-N8, стили и картинки
-- index.html: главная для N10
-- todo/: список задач N11
-- hobiji/: список хобби N12
-- uzdevumi/: список задач с сохранением N13
-- melnraksti/: черновики, в Git не попадают
+1. vizitkarte/manavizitkarte.html: визитка N1
+2. profils/: страница N2-N8, стили и картинки
+3. index.html: главная для N10
+4. todo/: список задач N11
+5. hobiji/: список хобби N12
+6. uzdevumi/: список задач с сохранением N13
+7. melnraksti/: черновики, в Git не попадают
 
 ## N10
 
